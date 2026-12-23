@@ -32,7 +32,7 @@ reports/         — Periodic transparency reports
 
 | Grant | Grantee | Requested | Status |
 |---|---|---:|---|
-| [AI-Search Visibility (GEO) Audit + llms.txt and Structured-Data Pack](./grants/2026-03-ai-search-visibility.md) | Kavi Li | 900 USDC | Proposed |
+| [AI-Search Visibility (GEO) Audit + llms.txt and Structured-Data Pack](./grants/2026-03-ai-search-visibility.md) | Kavi Li (@hoangnamtaichua-prog) | 900 USDC | Proposed |
 
 ## Links
 

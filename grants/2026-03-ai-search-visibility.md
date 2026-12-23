@@ -8,7 +8,7 @@ This is deliberately scoped to the machine-discovery path. It does not duplicate
 
 ## Grantee
 
-- **Name:** Kavi Li
+- **Name:** Kavi Li (@hoangnamtaichua-prog)
 - **Background:** Remote specialist in GEO/AI-visibility audits, Web3 content/research and automation for SMBs and crypto projects (10+ years across content, research and AI tooling). Runs structured AI-citation audits — query sets, citation/accuracy scoring, llms.txt and schema fixes — and delivers PR-ready files maintainers can merge without extra work.
 - **Communication:** GitHub/Discord text and email; Google Meet voice if a call helps.
 - **Availability:** Can start within 48 hours of approval.
