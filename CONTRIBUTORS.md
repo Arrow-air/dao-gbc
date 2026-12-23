@@ -2,9 +2,9 @@
 
 The following individuals have signed the Arrow Air Contributor License Agreement (CLA):
 
-- thomasg (@thomasg)
-- Benjamin (@whitedadjokes)
-- Gavin (@sleety)
 - Alperen (@alperenag)
+- Benjamin (@whitedadjokes)
 - Erick (@errrks)
+- Gavin (@sleety)
 - Kavi Li (@hoangnamtaichua-prog)
+- thomasg (@thomasg)
