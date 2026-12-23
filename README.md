@@ -28,6 +28,12 @@ reports/         — Periodic transparency reports
 3. **Everything is tracked here** — every grant, bounty, and dollar spent is documented
 4. **Unspent funds carry forward** and are reported in the next funding request
 
+## Grants
+
+| Grant | Grantee | Requested | Status |
+|---|---|---:|---|
+| [AI-Search Visibility (GEO) Audit + llms.txt and Structured-Data Pack](./grants/2026-03-ai-search-visibility.md) | Kavi Li (@hoangnamtaichua-prog) | 900 USDC | Proposed |
+
 ## Links
 
 - [AIP-002: Creation of GBC](https://github.com/Arrow-air/dao-aips/blob/main/AIPs/AIP-002.md)
